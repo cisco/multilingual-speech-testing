@@ -12,8 +12,14 @@ We share [helper code](survey-setup-tools/survey-generation/MUSHRA/) to set up c
 
 ## Low-Resource Audio Codec (LRAC) Challenge Test Data
 
-This repo hosts the test data for the [Low-Resource Audio Codec (LRAC) Challenge 2025](https://crowdsourcing.cisco.com/lrac-challenge/2025/). The open test sets for both challenge tracks have been released now and each contain clean speech as well as reverberant and noisy test folders with respective clean references. Please consult the [open test set description](https://crowdsourcing.cisco.com/lrac-challenge/2025/evaluation#objective-evaluation) for further details. The open test sets are designed specifically for evaluation with objective metrics. 
-In the final test phase, we will also release blind testing materials for human listening tests, which will be used to determine the challenge winner. These test sets contain predominantly real-world recordings. Please check the [evaluation plan](https://crowdsourcing.cisco.com/lrac-challenge/2025/evaluation#subjective-evaluation) for further details. The blind test sets will be released on September 30, 2025. 
+This repo hosts the test data for the Low-Resource Audio Codec (LRAC) Challenge 2025 and 2026.
+
+### LRAC 2025
+The open test sets for both challenge tracks of the [Low-Resource Audio Codec (LRAC) Challenge 2025](https://crowdsourcing.cisco.com/lrac-challenge/2025/) have been released now, and each contain clean speech as well as reverberant and noisy test folders with respective clean references. Please consult the [open test set description](https://crowdsourcing.cisco.com/lrac-challenge/2025/evaluation#objective-evaluation) for further details. The open test sets are designed specifically for evaluation with objective metrics. The blind testing materials for human listening tests is also available here. These test sets contain predominantly real-world recordings. Please check the [evaluation plan](https://crowdsourcing.cisco.com/lrac-challenge/2025/evaluation#subjective-evaluation) for further details. The blind test sets were released on September 30, 2025. 
+
+### LRAC 2.0 (2026)
+
+The blind test set for the [Low-Resource Audio Codec (LRAC) 2.0 Challenge 2026](https://crowdsourcing.cisco.com/lrac-challenge/2026/) will be hosted in this repo. The blind test set, designed for human listening tests, consists of real-world recordings in English, Mandarin, and Spanish. For more details, check the [evaluation plan](https://crowdsourcing.cisco.com/lrac-challenge/2026/evaluation#subjective-battery). The blind test sets will be released on December 1, 2026.
 
 ## Acknowledgements
 
