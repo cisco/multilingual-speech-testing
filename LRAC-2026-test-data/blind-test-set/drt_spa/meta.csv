@@ -1,0 +1,213 @@
+,filename,target,speaker_id,gender,age,country,license,license_url,n_samples,srcFilename,src_website
+0,caso_A2I5WWSM7AQRA5_f0469c1b0f0a467c871fc47064463c3d.wav,caso,A2I5WWSM7AQRA5,male,20-60,Guatemala,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+1,checo_AQCMQQXO9WLFJ_dff4eb29b2d440f59986918cc24d53a7.wav,checo,AQCMQQXO9WLFJ,male,20-60,Mexico,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+2,duna_AQCMQQXO9WLFJ_2b431662cfe5471c8d6f362bf8ea86e8.wav,duna,AQCMQQXO9WLFJ,male,20-60,Mexico,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+3,fuente_7507_bbda9baf4d704c6bbc897873468d946c.wav,fuente,7507,male,20-60,Poland,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+4,leyes_7507_cce68abe913c46daae10154b0e5d284c.wav,leyes,7507,male,20-60,Poland,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+5,meta_7627_42fb462049af47c68b92446ecf81c97b.wav,meta,7627,male,20-60,Panama,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+6,paso_7507_7ce2714dc951470582c8c5733ed5eeac.wav,paso,7507,male,20-60,Poland,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+7,peto_7473_72ccef8541614aed8d7f3600593ce78b.wav,peto,7473,male,20-60,Colombia,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+8,queso_7510_b1f7e44c23f249cc9c8f9fadbefde19d.wav,queso,7510,male,20-60,Venezuela,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+9,rama_7480_9f35dd18ada84e51bce3b9f4c56ea82c.wav,rama,7480,male,20-60,Costa Rica,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+10,tardo_A2I5WWSM7AQRA5_07e759901de4475ba3157e7583a1b574.wav,tardo,A2I5WWSM7AQRA5,male,20-60,Guatemala,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+11,trama_7627_2946529106cc4798bf5d6a3492963045.wav,trama,7627,male,20-60,Panama,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+12,tuna_7627_fcc1ef9525a24edeb203f99fc1092a34.wav,tuna,7627,male,20-60,Panama,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+13,yoyo_7480_9778cf903b714f8db7f9c3d2582fca2f.wav,yoyo,7480,male,20-60,Costa Rica,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+14,chupe_7514_dc346e249c454e5dafd109c406a432d1.wav,chupe,7514.0,female,20-60,Venezuela,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+15,cobre_7497_9ef2bd807d1b4a7e91c77eaa6a8f5b17.wav,cobre,7497.0,female,20-60,Argentina,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+16,dardo_7509_cc9181032e93448a8ae5cb3641b35715.wav,dardo,7509,female,20-60,Venezuela,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+17,deme_7439_ddfc98f8e2014d56a191ec568d82fed4.wav,deme,7439,female,20-60,Colombia,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+18,dia_7509_f82ef7a40d31465493ab46244fca3f8c.wav,día,7509,female,20-60,Venezuela,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+19,feto_7463_4177a37b6ce84561adfc9c39df8ed993.wav,feto,7463,female,20-60,Dominican Republic,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+20,foco_7514_ce2f48818347458ab208d1ad59d1bb4e.wav,foco,7514,female,20-60,Venezuela,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+21,lenes_7582_d7bbea53a12c4efea5327a335c1de83c.wav,leñes,7582,female,20-60,Colombia,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+22,lomo_7581_f8da902d757b4fe69743db07395ab25c.wav,lomo,7581,female,20-60,Argentina,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+23,majo_7463_86b6601c1b3b42178168511995819bc8.wav,majo,7463,female,20-60,Dominican Republic,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+24,mano_7509_139c6a5db060468ab3ab2915c47f30b7.wav,maño,7509,female,20-60,Venezuela,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+25,paja_A2HGSFG0CL508L_00dd518da6ac4c13b09a4ef313431a48.wav,paja,A2HGSFG0CL508L,female,20-60,Colombia,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+26,peso_7509_c156534f925e4b72baa0143edd070021.wav,peso,7509,female,20-60,Venezuela,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+27,pitar_7459_71672511f6d84da1a845c52680b819b0.wav,pitar,7459,female,20-60,Colombia,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+28,puente_7514_8f475b05b58c4636aec6e7b323180783.wav,puente,7514,female,20-60,Venezuela,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+29,pura_A2HGSFG0CL508L_08047ecc0784475fa2217dbe641c88b0.wav,pura,A2HGSFG0CL508L,female,20-60,Colombia,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+30,rana_7465_619c4279905140c9b1f43080366a398b.wav,rana,7465,female,20-60,Guatemala,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+31,tacha_7582_133a96beadba47b19e1696f0e39c777d.wav,tacha,7582,female,20-60,Colombia,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+32,yupi_7509_8099912fa1094c83925a6a7df12e1b24.wav,yupi,7509,female,20-60,Venezuela,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+33,baje_A2ONQYOHK167IH_e4606493333248d0b61921f2df32169a.wav,baje,A2ONQYOHK167IH,female,20-60,Colombia,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+34,checo_7465_25f522c0ed954420b3459235327bae77.wav,checo,7465,female,20-60,Guatemala,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+35,cura_A9FPRYV5S95UA_5449dc62bdae4e1192c3d50bd5a659b4.wav,cura,A9FPRYV5S95UA,female,20-60,Spain,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+36,debe_7509_06031e1d62a4447789677d7609d78631.wav,debe,7509,female,20-60,Venezuela,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+37,faro_7465_c3215b8b6afa471892a9e28fadb5f358.wav,faro,7465,female,20-60,Guatemala,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+38,fila_7465_315559be633945ff9fe9f345b2227205.wav,fila,7465,female,20-60,Guatemala,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+39,haya_7463_a5cd6029c4b0418b9e04bcc13779eae0.wav,haya,7463,female,20-60,Dominican Republic,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+40,leyes_7463_3bb36421572143429b5e3f8a50ffea79.wav,leyes,7463,female,20-60,Dominican Republic,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+41,lobo_7509_b48c4efa7aca439b80f9199810fb63fa.wav,lobo,7509,female,20-60,Venezuela,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+42,Lugo_A2HGSFG0CL508L_2dfd9b71c1ff427faa4980cc4d7f72ac.wav,lugo,A2HGSFG0CL508L,female,20-60,Colombia,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+43,peto_A2ONQYOHK167IH_2fa7479968d14834b52eb781fa4ad26d.wav,peto,A2ONQYOHK167IH,female,20-60,Colombia,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+44,pobre_A2HGSFG0CL508L_e46b24773df94b83a7d55f30c3b46fc5.wav,pobre,A2HGSFG0CL508L,female,20-60,Colombia,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+45,poro_A2HGSFG0CL508L_ecf3d8c3ad9d47ed8721fc373cc63f2a.wav,poro,A2HGSFG0CL508L,female,20-60,Colombia,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+46,priva_7463_45c0aac6043f424fbf148d0b477b96ce.wav,priva,7463,female,20-60,Dominican Republic,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+47,sumo_7509_7c36a250491b48a4aeea46ed36cfc989.wav,sumo,7509,female,20-60,Venezuela,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+48,suyo_7509_bc1502f762594d43b9ed6f9a98c82b18.wav,suyo,7509,female,20-60,Venezuela,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+49,tardo_7463_22264c1baba14c8aaed163b37df00517.wav,tardo,7463,female,20-60,Dominican Republic,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+50,yodo_A2ONQYOHK167IH_c08f92639d0a431ba25e2b4b41429f5c.wav,yodo,A2ONQYOHK167IH,female,20-60,Colombia,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+51,chelo_7507_71f7527a6bf7440eaaf8213b249ea449.wav,chelo,7507.0,male,20-60,Poland,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+52,chino_A2I5WWSM7AQRA5_74007d2155fe4656b2a070ab55864fb8.wav,chino,A2I5WWSM7AQRA5,male,20-60,Guatemala,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+53,chupe_7627_b89277c3858b43eab07f0e08e4379cbc.wav,chupe,7627,male,20-60,Panama,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+54,cobre_A2I5WWSM7AQRA5_215cb168a7b64b329d4705bc151f4ee6.wav,cobre,A2I5WWSM7AQRA5,male,20-60,Guatemala,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+55,cuyo_A2I5WWSM7AQRA5_c6cd1828f2df43bf9697ccea610eecf1.wav,cuyo,A2I5WWSM7AQRA5,male,20-60,Guatemala,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+56,dia_A2I5WWSM7AQRA5_3b213edb3c2f46e785726c93afce532e.wav,día,A2I5WWSM7AQRA5,male,20-60,Guatemala,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+57,hielo_7510_6fd43a17e7ca452aadf4925029f95871.wav,hielo,7510,male,20-60,Venezuela,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+58,mano_AQCMQQXO9WLFJ_64b97e6bd4cd437b8c885c2122900c26.wav,maño,AQCMQQXO9WLFJ,male,20-60,Mexico,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+59,Mino_A2Y7FD1D7PUGBL_368ce9aa40d3462d8160b021c354a654.wav,miño,A2Y7FD1D7PUGBL,male,20-60,Venezuela,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+60,nudo_7553_e5f5a566ea664085a6855e7685cfe0a4.wav,nudo,7553,male,20-60,Argentina,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+61,pata_AQCMQQXO9WLFJ_82682e95f4c947aeb4ca9756e16bce58.wav,pata,AQCMQQXO9WLFJ,male,20-60,Mexico,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+62,poco_7626_d3d0444c80074fb48b9cebb18290e8b0.wav,poco,7626,male,20-60,Venezuela,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+63,prima_A2Y7FD1D7PUGBL_1c5ae5d8a2104f0ca19b2626ea2b99b7.wav,prima,A2Y7FD1D7PUGBL,male,20-60,Venezuela,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+64,pura_A2I5WWSM7AQRA5_3087489bffd64ca38cbad5d1ae71ab46.wav,pura,A2I5WWSM7AQRA5,male,20-60,Guatemala,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+65,quitar_A2I5WWSM7AQRA5_74d04c511dca43a1b4dac816d7fa1d7d.wav,quitar,A2I5WWSM7AQRA5,male,20-60,Guatemala,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+66,rana_A2I5WWSM7AQRA5_25811a39515f496ea2e8c8a31ac5c79c.wav,rana,A2I5WWSM7AQRA5,male,20-60,Guatemala,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+67,reyes_7507_3f4e569cb33249b9b7c9efd2ff1bf649.wav,reyes,7507,male,20-60,Poland,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+68,toro_7627_279d7968415e4d82b51b33af514ab029.wav,toro,7627,male,20-60,Panama,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+69,yema_AQCMQQXO9WLFJ_ca08a973e25d4d2cb0220a7b6197f5e0.wav,yema,AQCMQQXO9WLFJ,male,20-60,Mexico,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+70,Chema_7550_b24f1a2c8ecb41ec828aa6765ced5fc2.wav,chema,7550.0,male,20-60,Costa Rica,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+71,chupi_7507_cdc25d24706247489c72c44d468c27b2.wav,chupi,7507,male,20-60,Poland,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+72,cura_7627_b2a1011af7834e52beba0049504756ba.wav,cura,7627,male,20-60,Panama,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+73,fila_7507_33450083345f4368abb30370c4da218d.wav,fila,7507,male,20-60,Poland,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+74,lobo_A2Y7FD1D7PUGBL_43290f369c55487f9ce701a0f1b90189.wav,lobo,A2Y7FD1D7PUGBL,male,20-60,Venezuela,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+75,mayo_A2Y7FD1D7PUGBL_80a2b38bea90428f915e5705d7ea3789.wav,mayo,A2Y7FD1D7PUGBL,male,20-60,Venezuela,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+76,pecho_A2Y7FD1D7PUGBL_75e89ad1881c45f6a274a6f9fc477bb9.wav,pecho,A2Y7FD1D7PUGBL,male,20-60,Venezuela,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+77,poro_AQCMQQXO9WLFJ_1fc3e918d60340c9b93680baa32c715f.wav,poro,AQCMQQXO9WLFJ,male,20-60,Mexico,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+78,puerca_7480_0fb747a31351405d9f96cda2ccd0b4f7.wav,puerca,7480,male,20-60,Costa Rica,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+79,seco_7510_c305fe6a9686454e841305f7f11fbce0.wav,seco,7510,male,20-60,Venezuela,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+80,suyo_7510_b3475caa81b845e7b3b491186f37a529.wav,suyo,7510,male,20-60,Venezuela,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+81,tono_7626_c3355c844c1a4713a207182680a8def6.wav,tono,7626,male,20-60,Venezuela,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+82,chapa_7463_f02fd69845724483baee484e61900c5e.wav,chapa,7463,female,20-60,Dominican Republic,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+83,chelo_7514_19ae4300c0504256bc54e4a721a0f979.wav,chelo,7514,female,20-60,Venezuela,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+84,chino_7514_4b75ab07f37445df87e74e7aa36584fc.wav,chino,7514,female,20-60,Venezuela,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+85,dorso_7509_c7a6bdf387df4331a1a241f0c5509674.wav,dorso,7509,female,20-60,Venezuela,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+86,hada_A2ONQYOHK167IH_e8f351efb0be4a4fa6f36f817e367d0a.wav,hada,A2ONQYOHK167IH,female,20-60,Colombia,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+87,hielo_7509_df6dedd3d7c44936bb23d7960d8bd796.wav,hielo,7509,female,20-60,Venezuela,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+88,lujo_7509_06740652eab64496b84723b18df02791.wav,lujo,7509,female,20-60,Venezuela,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+89,Mino_A2ONQYOHK167IH_c2491248d3e4469ba4e70330683da8bf.wav,miño,A2ONQYOHK167IH,female,20-60,Colombia,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+90,neta_A2ONQYOHK167IH_54d94ffafa0e446ea314aa688f9a4a7f.wav,neta,A2ONQYOHK167IH,female,20-60,Colombia,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+91,nudo_7581_88bcfa1451134a0eb97e67ef87830090.wav,nudo,7581,female,20-60,Argentina,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+92,oso_7619_3762fc9933004b189ef3d14d1c94a805.wav,oso,7619,female,20-60,Mexico,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+93,pierna_A2C6OFU00UCEER_8fe6507d656c4b72aac4b66d104556c8.wav,pierna,A2C6OFU00UCEER,female,20-60,Estonia,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+94,poco_A2HGSFG0CL508L_5e750ba3f9da4cf1bbe19f8724caaf10.wav,poco,A2HGSFG0CL508L,female,20-60,Colombia,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+95,quitar_7582_e386bf13a23244beab74d40f8772cc0f.wav,quitar,7582,female,20-60,Colombia,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+96,reyes_7463_aa9c6122248c45358cf5030685fb0e62.wav,reyes,7463,female,20-60,Dominican Republic,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+97,sino_7582_c714dbb559e84b80a9f5ea4186bae1ce.wav,sino,7582,female,20-60,Colombia,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+98,tasa_7439_746e04fc77a448b1b357ca57d0a6e4ac.wav,tasa,7439,female,20-60,Colombia,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+99,tenso_7582_44e343dc4d9c469997b439961862bfa9.wav,tenso,7582,female,20-60,Colombia,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+100,tomo_7463_79acc243c1f7467694614ce95414d6e1.wav,tomo,7463,female,20-60,Dominican Republic,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+101,toro_A2HGSFG0CL508L_ff720eb5acee45a9a868ea9f8ccd6b3e.wav,toro,A2HGSFG0CL508L,female,20-60,Colombia,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+102,tuerca_A9FPRYV5S95UA_b8b0eb0127d8444aa4c85cdb8c99454c.wav,tuerca,A9FPRYV5S95UA,female,20-60,Spain,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+103,caso_7484_1ed6264b4acb40a7a5e6ec9622a2b2b9.wav,caso,7484.0,female,20-60,Venezuela,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+104,chupi_7582_cbfcda55485e4fd5b9aec6fd8bb3af8c.wav,chupi,7582.0,female,20-60,Colombia,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+105,cuno_7509_b340423d00ef47dcafebd09fa23d78a8.wav,cuño,7509.0,female,20-60,Venezuela,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+106,fuente_7459_5e5acfb1896c477eb7899b4da6c3d866.wav,fuente,7459,female,20-60,Colombia,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+107,mago_7509_e914089a5b0849d1bdcc7f842fb03883.wav,mago,7509,female,20-60,Venezuela,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+108,ocho_7509_16ee7e9699f8441e891acf0971c5a57b.wav,ocho,7509,female,20-60,Venezuela,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+109,paga_7509_1e9aa28f59eb4152b573859c35a3c6ea.wav,paga,7509,female,20-60,Venezuela,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+110,papa_A2HGSFG0CL508L_c8f30346a4dc42b383967fd0f5a602ac.wav,papa,A2HGSFG0CL508L,female,20-60,Colombia,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+111,paso_A9FPRYV5S95UA_82dd817f37694b47853da2dbaf485030.wav,paso,A9FPRYV5S95UA,female,20-60,Spain,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+112,pecho_7514_39dca49c30684653a7fa5d20fe3c4d1b.wav,pecho,7514,female,20-60,Venezuela,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+113,queso_7514_d9429c44d411432f8d068951a0839bb8.wav,queso,7514,female,20-60,Venezuela,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+114,redes_7582_dcbd03417ac94154b6570c5a21890b86.wav,redes,7582,female,20-60,Colombia,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+115,seco_7484_1e98e96fd00845d29bf9e993aacd6a5c.wav,seco,7484,female,20-60,Venezuela,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+116,techo_7514_c3b82ce9fc1645ea83ec45177989a3c7.wav,techo,7514,female,20-60,Venezuela,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+117,tierna_A2C6OFU00UCEER_e87108dc347341dfa265b1a38d70dec1.wav,tierna,A2C6OFU00UCEER,female,20-60,Estonia,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+118,tono_A2ONQYOHK167IH_79bed78c3e204487a37470dba7a32067.wav,tono,A2ONQYOHK167IH,female,20-60,Colombia,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+119,torso_7582_f42de42ba6514e9d8ee036da9f4051d1.wav,torso,7582,female,20-60,Colombia,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+120,trama_7439_c2ede15c51174086a4345d214119c6ed.wav,trama,7439,female,20-60,Colombia,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+121,tuna_7514_956dee5c8b614821819ac6c3ebbe0723.wav,tuna,7514,female,20-60,Venezuela,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+122,yapa_7509_8525ba58ac4f49808ef72a120eff3db6.wav,yapa,7509,female,20-60,Venezuela,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+123,chapa_7550_48213b860add48c9951734b7c0b7f50d.wav,chapa,7550,male,20-60,Costa Rica,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+124,dardo_A2I5WWSM7AQRA5_7ddcfd12ebda41ed8a61e69e1743bcd3.wav,dardo,A2I5WWSM7AQRA5,male,20-60,Guatemala,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+125,dorso_7507_30e29d9dfeca47319a336de4882c842f.wav,dorso,7507,male,20-60,Poland,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+126,lenes_A2FFE4IN12DO5D_d0f1018b004d4d87af9c53571db37b33.wav,leñes,A2FFE4IN12DO5D,male,20-60,Ecuador,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+127,lije_A2Y7FD1D7PUGBL_9b8ae92d24b140de84e33ae5a29a3b09.wav,lije,A2Y7FD1D7PUGBL,male,20-60,Venezuela,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+128,oso_7510_e5efcabaf09e431fa6c7765a3a05af25.wav,oso,7510,male,20-60,Venezuela,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+129,paja_A2I5WWSM7AQRA5_f17681d1dbd84bc59b7d7d8931e582f7.wav,paja,A2I5WWSM7AQRA5,male,20-60,Guatemala,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+130,peso_7550_daf4235bd7cb4da39977e66d24374075.wav,peso,7550,male,20-60,Costa Rica,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+131,pierna_A2I5WWSM7AQRA5_d7d531033a154f6dbd2752fe3f6d9443.wav,pierna,A2I5WWSM7AQRA5,male,20-60,Guatemala,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+132,puente_7626_caf27cf7fd554a1fbb1615ca8785c60f.wav,puente,7626,male,20-60,Venezuela,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+133,sino_7550_d93887a968ee4e7d85f6c4debfe023f9.wav,sino,7550,male,20-60,Costa Rica,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+134,supe_A2I5WWSM7AQRA5_6b9609c7b9984a9d8578be3fca5f0ff7.wav,supe,A2I5WWSM7AQRA5,male,20-60,Guatemala,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+135,tacha_7510_413de554b4cc4a0fbb027b97778e83e7.wav,tacha,7510,male,20-60,Venezuela,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+136,traba_7627_97dea6262d164b0cb61dfcecb51f0713.wav,traba,7627,male,20-60,Panama,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+137,yola_A2Y7FD1D7PUGBL_8b49b348eab241009305b260679e96d9.wav,yola,A2Y7FD1D7PUGBL,male,20-60,Venezuela,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+138,yupi_7473_93f6d03abae24ce6b98f5777e6c8ab22.wav,yupi,7473,male,20-60,Colombia,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+139,baje_A2Y7FD1D7PUGBL_d3bef7076a6f4db8aed3fd61650deeb9.wav,baje,A2Y7FD1D7PUGBL,male,20-60,Venezuela,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+140,chola_7627_295f5a0dc3474f91a53667823d64cbf6.wav,chola,7627,male,20-60,Panama,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+141,cuno_7480_bd9f984ad3f64407ac5fc5d366a8a6dc.wav,cuño,7480,male,20-60,Costa Rica,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+142,debe_7627_cab1d53002c547e7bfd315b3398913de.wav,debe,7627,male,20-60,Panama,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+143,denso_7510_d0c0ebf7efa849409cd5daab04c93e0f.wav,denso,7510,male,20-60,Venezuela,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+144,faro_7473_84267cc1aec743bfb6db41776e91a801.wav,faro,7473,male,20-60,Colombia,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+145,haya_7480_75c3bbb392bd4828b79d2cd201523ffa.wav,haya,7480,male,20-60,Costa Rica,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+146,ligue_AQCMQQXO9WLFJ_dc699876d70f4a2881763cbde90d7323.wav,ligue,AQCMQQXO9WLFJ,male,20-60,Mexico,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+147,Lugo_A2Y7FD1D7PUGBL_76eada0adba1433bb022ccf3f99e5eac.wav,lugo,A2Y7FD1D7PUGBL,male,20-60,Venezuela,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+148,mago_AQCMQQXO9WLFJ_d09ba285cd5c4466a7bd9530cecc119b.wav,mago,AQCMQQXO9WLFJ,male,20-60,Mexico,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+149,mudo_A2Y7FD1D7PUGBL_4fcd46f76877410da44c37cee44d3371.wav,mudo,A2Y7FD1D7PUGBL,male,20-60,Venezuela,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+150,nino_7480_6772edd87c1d4d9f8e8886229e37a6bf.wav,niño,7480,male,20-60,Costa Rica,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+151,ocho_7480_cdfdd132d5624f0caa06155ed8a216f7.wav,ocho,7480,male,20-60,Costa Rica,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+152,paga_7507_29f98c99f8cb43d0ab3c790c6cb85612.wav,paga,7507,male,20-60,Poland,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+153,papa_AQCMQQXO9WLFJ_a74ae5327bfa4e0e9ef3c4a08053ed40.wav,papa,AQCMQQXO9WLFJ,male,20-60,Mexico,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+154,pila_7627_0dfad5c2b20b4930a1e606df6a9f8d78.wav,pila,7627,male,20-60,Panama,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+155,pobre_7626_e67c22afdbfd45f3a58b95a2beb74ee5.wav,pobre,7626,male,20-60,Venezuela,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+156,priva_7627_594df7974c4b4986a1bc5b4a546a9944.wav,priva,7627,male,20-60,Panama,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+157,redes_AQCMQQXO9WLFJ_9f8c4129bbae4007a09d404bf91451b7.wav,redes,AQCMQQXO9WLFJ,male,20-60,Mexico,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+158,subo_A2I5WWSM7AQRA5_2bb91da7b932490183084062077c3a74.wav,subo,A2I5WWSM7AQRA5,male,20-60,Guatemala,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+159,sumo_7510_8ea41a99725a4e2394479f42e374d6a3.wav,sumo,7510,male,20-60,Venezuela,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+160,techo_7510_20f6472ebee64056b5d0e1954ccd22e6.wav,techo,7510,male,20-60,Venezuela,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+161,tierna_A2I5WWSM7AQRA5_6f145db20703458990410df80d90fba0.wav,tierna,A2I5WWSM7AQRA5,male,20-60,Guatemala,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+162,torso_A2I5WWSM7AQRA5_57c8e88f3f4b4eddb667a075747dc887.wav,torso,A2I5WWSM7AQRA5,male,20-60,Guatemala,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+163,vague_7510_2b038cdc437d40af8fd6e0aeb80aeba8.wav,vague,7510,male,20-60,Venezuela,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+164,yapa_A2I5WWSM7AQRA5_40233f7658c34a2b9bf36b09b5c720fb.wav,yapa,A2I5WWSM7AQRA5,male,20-60,Guatemala,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+165,yodo_7627_71a7b7686ff343e59217bcf9c909eb18.wav,yodo,7627,male,20-60,Panama,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+166,bana_7463_79222dcc79ee479f9f14391fef6c6eeb.wav,baña,7463.0,female,20-60,Dominican Republic,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+167,cuyo_7509_ffc6c0cacf084ebf8b562f67f89a1441.wav,cuyo,7509,female,20-60,Venezuela,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+168,lije_7465_a72b82817c6a4670ac18bd019e6b9aa9.wav,lije,7465,female,20-60,Guatemala,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+169,paro_7465_42997b736aaf46a48931900e489e072f.wav,paro,7465,female,20-60,Guatemala,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+170,pata_7465_a072bd980021406b90aa8676688c3515.wav,pata,7465,female,20-60,Guatemala,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+171,prima_7463_ded4245b66ae4d65a537d26bfbcb5646.wav,prima,7463,female,20-60,Dominican Republic,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+172,sudo_7459_026950509e1948959bc93d3cfb2e40f8.wav,sudo,7459,female,20-60,Colombia,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+173,supe_7582_4587e5982ad742888785bdd59590c551.wav,supe,7582,female,20-60,Colombia,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+174,traba_7514_ff959adb882e4f028209347064a79b18.wav,traba,7514,female,20-60,Venezuela,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+175,tia_7465_9de19f2996274975bc953963b2e3e45c.wav,tía,7465,female,20-60,Guatemala,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+176,vaya_7463_19b6b4ad62cb4c9eac069e080a0d7664.wav,vaya,7463,female,20-60,Dominican Republic,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+177,yema_7509_54c3d835221c4e22a9c32acf73d010c2.wav,yema,7509,female,20-60,Venezuela,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+178,yola_7509_fa0ab6b49a564ed39085de432d55da80.wav,yola,7509,female,20-60,Venezuela,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+179,Chema_7509_1f9fc6e7f60c486b9790e7af7a942d8f.wav,chema,7509.0,female,20-60,Venezuela,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+180,chola_7509_56e3fd130dd246249fac5247f46f0439.wav,chola,7509.0,female,20-60,Venezuela,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+181,denso_7514_8f4d032215b64408a10834636599762d.wav,denso,7514,female,20-60,Venezuela,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+182,duna_7509_b67011a1fc32464a86f68b92f1ab4428.wav,duna,7509,female,20-60,Venezuela,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+183,ligue_7514_a280bffa605640afae902ae08530f9b5.wav,ligue,7514,female,20-60,Venezuela,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+184,mayo_A2HGSFG0CL508L_f2fe1955e5014bb5b41d25fc9dffdbaf.wav,mayo,A2HGSFG0CL508L,female,20-60,Colombia,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+185,meta_7582_bfd93e65d0f341ce894761b4ffd3085b.wav,meta,7582,female,20-60,Colombia,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+186,mudo_7509_f44aa99f58f645a587903362b8a8075b.wav,mudo,7509,female,20-60,Venezuela,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+187,nino_A2HGSFG0CL508L_da41d3a35faf4ba3bff094390ec57535.wav,niño,A2HGSFG0CL508L,female,20-60,Colombia,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+188,pila_7465_68da3d2c79f4435387a290afc7f2dfe4.wav,pila,7465,female,20-60,Guatemala,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+189,puerca_7463_8922bbc026e34dd2a6fa6605b1044932.wav,puerca,7463,female,20-60,Dominican Republic,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+190,rama_7463_e791cc312cf64f7a9388f1a9f333ab56.wav,rama,7463,female,20-60,Dominican Republic,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+191,subo_7509_15e3a5dfc49f40d5a8a468b216687032.wav,subo,7509,female,20-60,Venezuela,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+192,vague_7463_7c5f744e2d804817bcec18608cfcf6dd.wav,vague,7463,female,20-60,Dominican Republic,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+193,yoyo_7582_0fc4775b798d48f086868dfc5160ed95.wav,yoyo,7582,female,20-60,Colombia,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+194,bana_7550_3a07e41ab3704ade9f84651c3d48c4de.wav,baña,7550.0,male,20-60,Costa Rica,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+195,deme_7507_6087770af8764167bb9e5836a57f40f2.wav,deme,7507,male,20-60,Poland,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+196,feto_7510_9c27e455a39d413eb6ddaee8efffa24c.wav,feto,7510,male,20-60,Venezuela,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+197,foco_A2E41R5V3SIL6L_8211da8756da432aaea8b026f13ec5d0.wav,foco,A2E41R5V3SIL6L,male,20-60,Venezuela,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+198,hada_A2I5WWSM7AQRA5_36bf3a9bcd334b50966dcf71727bf7ae.wav,hada,A2I5WWSM7AQRA5,male,20-60,Guatemala,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+199,lomo_7480_b4aad3d5c67b4a50818427ad2f313ab5.wav,lomo,7480,male,20-60,Costa Rica,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+200,lujo_7507_c99818118e6448a8a474561fe85bd1c2.wav,lujo,7507,male,20-60,Poland,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+201,majo_7627_53f09b087be24e6da984e378cbf217dd.wav,majo,7627,male,20-60,Panama,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+202,neta_7507_0081d846d6014f2c9ae95d3bd26d6433.wav,neta,7507,male,20-60,Poland,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+203,paro_7473_31afcb2e84e74bc48c07e4e6c716f19f.wav,paro,7473,male,20-60,Colombia,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+204,pitar_7550_ee6faa7f60f149a6b909dbbd637fa8e5.wav,pitar,7550,male,20-60,Costa Rica,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+205,sudo_7510_b6e83fba2acc419cb956fe0ad24e8c7e.wav,sudo,7510,male,20-60,Venezuela,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+206,tasa_7507_3d8902aa21f941f2920bd37b71b2a641.wav,tasa,7507,male,20-60,Poland,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+207,tenso_7507_e190f572c12d466cb865c49acfdfb3bc.wav,tenso,7507,male,20-60,Poland,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+208,tomo_7627_b717e6351948491bb21cb1d3ffce2b52.wav,tomo,7627,male,20-60,Panama,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+209,tuerca_7626_daf233a8827b4da58df4d81aacc43d9c.wav,tuerca,7626,male,20-60,Venezuela,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+210,tia_7507_70398178d18f4c18a261ef6a8ca30a7b.wav,tía,7507,male,20-60,Poland,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data
+211,vaya_7473_1a04da9f2bc142cda10c9bf34f2fd20f.wav,vaya,7473,male,20-60,Colombia,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,,,original data

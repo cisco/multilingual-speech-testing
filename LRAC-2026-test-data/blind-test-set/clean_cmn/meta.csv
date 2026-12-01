@@ -1,0 +1,31 @@
+filename,gender,speech_style,language,transcription,source_dataset,source_url,source_work,source_creator,license,license_url,duration_measured_s,n_samples
+clean_cmn_001.wav,female,conversational,chinese,昨天起床非常晚 北方冬季冰雪多,original data,original data,original data,original data,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,5.78,138720
+clean_cmn_002.wav,female,conversational,chinese,它就能做凉拌面那片鲜花更漂亮,original data,original data,original data,original data,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,5.56,133440
+clean_cmn_003.wav,female,conversational,chinese,飲料基本喝光了快叫服務員結賬,original data,original data,original data,original data,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,4.94,118560
+clean_cmn_004.wav,female,conversational,chinese,"喝完一瓶葡萄酒,周三上午来打针。",original data,original data,original data,original data,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,5.6,134400
+clean_cmn_005.wav,female,conversational,chinese,他很喜欢吃点心。后天就是儿童节。,original data,original data,original data,original data,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,6.74,161760
+clean_cmn_006.wav,female,conversational,chinese,"部分功课没做好,小朋友排队放学。",original data,original data,original data,original data,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,6.3,151200
+clean_cmn_007.wav,female,conversational,chinese,"需要五毛錢郵票, 玩具小熊在這裡。",original data,original data,original data,original data,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,7.0,168000
+clean_cmn_008.wav,female,N/A,chinese,我有两只很可爱的猫一个是黑白色的另一个是花色的花色的那只其实是我房东的猫但是他每天都会来我房间和我,original data,original data,original data,original data,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,9.82,235680
+clean_cmn_009.wav,female,conversational,chinese,資源、利潤向限要深入開展資源國情宣傳教育推動全社會牢固,original data,original data,original data,original data,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,9.0,216000
+clean_cmn_010.wav,male,read,chinese,"快去借几根蜡烛,彩虹有七种颜色。",original data,original data,original data,original data,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,5.42,130080
+clean_cmn_011.wav,male,conversational,chinese,"躺着看书会近视,我不大明白题目。",original data,original data,original data,original data,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,4.72,113280
+clean_cmn_012.wav,male,conversational,chinese,"从此不要再打架,严禁随处丢垃圾。",original data,original data,original data,original data,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,5.44,130560
+clean_cmn_013.wav,male,read,chinese,"這正是新款皮包,麻煩你走路輕點",original data,original data,original data,original data,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,5.6,134400
+clean_cmn_014.wav,male,conversational,chinese,"明早乘船去上海,旁边桂花树真多。",original data,original data,original data,original data,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,5.48,131520
+clean_cmn_015.wav,male,conversational,chinese,"他高兴地站起来,肩膀偶尔有些痛。",original data,original data,original data,original data,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,4.86,116640
+clean_cmn_016.wav,male,conversational,chinese,"昨天起床非常晚,北方冬季冰雪多。",original data,original data,original data,original data,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,4.86,116640
+clean_cmn_017.wav,male,conversational,chinese,别弄脏了新球鞋我计划去泡温泉,original data,original data,original data,original data,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,5.04,120960
+clean_cmn_018.wav,male,conversational,chinese,前面有许多路灯事故应如何报警,original data,original data,original data,original data,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,4.42,106080
+clean_cmn_019.wav,male,read,chinese,夏天你穿长裤吗?纯棉布料比较贵。,original data,original data,original data,original data,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,5.7,136800
+clean_cmn_020.wav,male,conversational,chinese,"出門前關掉窗戶,比賽已經快完了",original data,original data,original data,original data,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,4.32,103680
+clean_cmn_021.wav,male,read,chinese,"我要租间房子住,庆祝两周岁生日。",original data,original data,original data,original data,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,6.0,144000
+clean_cmn_022.wav,male,read,chinese,讨论很快结束了。云南有旅游景点。,original data,original data,original data,original data,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,5.2,124800
+clean_cmn_023.wav,male,conversational,chinese,学生要举办活动国庆节放假通知,original data,original data,original data,original data,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,5.478375,131481
+clean_cmn_024.wav,female,N/A,chinese,不取得明显成效经济运行开局良好高质量发展取得新成效会议指出要辩证看待一季度经济数据,original data,original data,original data,original data,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,10.291166666666667,246988
+clean_cmn_025.wav,female,N/A,chinese,粘米面加快构建新发展格局着力推动高质量发展慎终如始抓好疫情防控要,original data,original data,original data,original data,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,9.330708333333334,223937
+clean_cmn_026.wav,female,N/A,chinese,可是谁知道呢从小到大我一直想养的宠物就是狗从小到大我一直都想拥有一只狗但是我的妈妈一直都不让因为他觉得狗身上的毛,original data,original data,original data,original data,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,9.94,238560
+clean_cmn_027.wav,female,conversational,chinese,5加6等于多少请搬开那些栏杆,original data,original data,original data,original data,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,4.431208333333333,106349
+clean_cmn_028.wav,female,N/A,chinese,N/A,original data,original data,original data,original data,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,6.32,151680
+clean_cmn_029.wav,male,N/A,chinese,N/A,original data,original data,original data,original data,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,4.6,110400
+clean_cmn_030.wav,female,N/A,chinese,之后就去河边捡一点小石头放在口袋里然后第2天在父亲带他们去看才的路上他顺便一边扔着小石头一边坐标系,original data,original data,original data,original data,CC-BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/deed.en,8.86,212640
