@@ -6,10 +6,10 @@ MUSHRA survey preparation utilities
 """
 
 from collections import defaultdict
-import os
 import pandas as pd
 import random
 
+from utils.validation import file_key
 from template_helpers.mushra_questions import (
     create_testing_question,
     create_training_choice_template,
@@ -538,9 +538,7 @@ def update_metafile_for_survey_creation(
     upload_df rows --> files in survey
     """
     # Define common key between dataframe and folder (name without extension)
-    input_df["common_key"] = input_df.apply(
-        lambda row: os.path.basename(row[target_filename_column]).split(".")[0], axis=1
-    )
+    input_df["common_key"] = input_df[target_filename_column].map(file_key)
 
     # Create mappings: common key - filepaths/s3_filepaths/s3_links
     filepath_mappings = defaultdict(dict)
@@ -867,8 +865,8 @@ def add_condition(
     for file in target_files:
         new_row = pd.DataFrame(
             {
-                target_column: [target_column],
-                "common_key": [file.split(".")[0]],
+                target_column: [file],
+                "common_key": [file_key(file)],
                 "filepath": [file],
                 "condition": [condition_name],
             }
@@ -902,17 +900,16 @@ def make_df_testing(conditions, input_testing_df, target_filename_column="filena
         )
 
     df_testing.reset_index(inplace=True, drop=True)
-    input_testing_df["common_key"] = input_testing_df.apply(
-        lambda row: os.path.basename(row[target_filename_column]).split(".")[0], axis=1
-    )
+    input_testing_df["common_key"] = input_testing_df[target_filename_column].map(file_key)
 
     # make a copy because the full df is needed later
     input_testing_df_copy = input_testing_df.copy()
-    for col in [target_filename_column, "filepath", "condition"]:
+    for col in [target_filename_column, "filepath"]:
         if col in input_testing_df_copy.columns:
             input_testing_df_copy = input_testing_df_copy.drop(columns=[col])
 
-    df_testing = df_testing.merge(input_testing_df_copy, how="left", on="common_key")
+    # Each condition has its own resource link for the same file.
+    df_testing = df_testing.merge(input_testing_df_copy, how="left", on=["common_key", "condition"])
 
     return df_testing
 

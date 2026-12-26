@@ -8,8 +8,14 @@ validation of the json input.
 """
 
 import os
+from pathlib import Path
 import pandas as pd
 import logging
+
+def file_key(filename):
+    """Match conditions by basename, removing only the final extension."""
+    return Path(filename).stem
+
 
 def validate_json_input(args_dict):
     """Validate MUSHRA json input.
@@ -229,7 +235,7 @@ def validate_survey_testing_input(df_testing, target_column):
     ), "The condition: 'anchor' must exists in the conditions to run the test"
 
     # Match whole file keys so file10 cannot supply missing conditions for file1.
-    file_keys = df_testing[target_column].str.split(".", n=1, regex=False).str[0]
+    file_keys = df_testing[target_column].map(file_key)
     for filename, rows in df_testing.groupby(file_keys, sort=False):
         present = set(rows["condition"])
         for condition in condition_names:
