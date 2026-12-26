@@ -138,7 +138,7 @@ def prepare_survey_quotas(testing_df, qualtrics_conf, conditions):
         )
 
     if number_of_questions_per_block is None and (not number_of_blocks is None):
-        number_of_questions_per_block = len(testing_df) // number_of_blocks
+        number_of_questions_per_block = max(1, len(testing_df) // number_of_blocks)
 
     #####################################
     # PART 1: Assign blocks to testing df
@@ -170,7 +170,7 @@ def prepare_survey_quotas(testing_df, qualtrics_conf, conditions):
 
     # CASE 1:
     # The len of the final block is equal to the len of other blocks
-    if last_block_size == number_of_questions_per_block:
+    if current_block_index == 1 or last_block_size == number_of_questions_per_block:
         print("Block distribution is even - no adjustments needed")
 
     # CASE 2 + 3:
@@ -377,12 +377,11 @@ def prepare_testing_questions(
     )
     current_number_of_components = get_number_of_survey_components(survey_data) + 1
 
-    # Create map between conditon and condition column name in the dataframe
-    condition_columns = [
-        column for column in testing_df.columns.tolist() if "link" in column
-    ]
+    # Only generated condition links are choices. resource_link is the source row.
+    suffix = "_condition_s3_filepath_link"
     condition_columns_map = {
-        item.split("_condition_")[0]: item for item in condition_columns
+        column[:-len(suffix)]: column
+        for column in testing_df.columns if column.endswith(suffix)
     }
 
     condition_index_mapping = {}

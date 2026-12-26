@@ -173,7 +173,10 @@ def main(args):
         target_filename_column=target_filename_column,
     )
     survey_data_mapping = prepare_survey_quotas(
-        testing_df=df_testing, qualtrics_conf=survey_options, conditions=conditions
+        # Each question contains all conditions for one recording.
+        testing_df=df_survey.drop_duplicates("common_key", ignore_index=True),
+        qualtrics_conf=survey_options,
+        conditions=conditions,
     )
 
     # Concat mappings in dataframe

@@ -1,8 +1,17 @@
+import json
+from pathlib import Path
+import subprocess
+import sys
+import tempfile
 import unittest
 
 import pandas as pd
 
-from survey.survey_preparation import make_df_testing, update_metafile_for_survey_creation
+from survey.survey_preparation import (
+    make_df_testing,
+    prepare_survey_quotas,
+    update_metafile_for_survey_creation,
+)
 from utils.validation import validate_survey_testing_input
 
 
@@ -46,3 +55,53 @@ class SurveyConditionsTests(unittest.TestCase):
             result[columns].itertuples(index=False, name=None),
             self.rows[columns].itertuples(index=False, name=None),
         )
+
+    def test_export_matches_each_question_and_choice_to_the_input(self):
+        root = Path(__file__).resolve().parent
+        recipe = json.loads((root / "examples/mushra_recipe_release.json").read_text())
+        with tempfile.TemporaryDirectory() as directory:
+            output = Path(directory)
+            rows = pd.DataFrame(
+                [(clip, condition, f"https://example.org/{condition}/{clip}")
+                 for clip in ("voice.1.wav", "voice.2.wav", "voice.3.wav", "voice.4.wav")
+                 for condition in ("ref", "anchor", "codec")],
+                columns=self.rows.columns,
+            )
+            rows.to_csv(output / "clips.csv", index=False)
+            recipe["survey_config"].update(
+                testing_metafile=str(output / "clips.csv"),
+                target_filename_column="clip",
+                output_dir=directory,
+            )
+            config = output / "recipe.json"
+            config.write_text(json.dumps(recipe))
+            run = subprocess.run(
+                [sys.executable, "create_mushra_test.py", "-ji", str(config)],
+                cwd=root, capture_output=True, text=True,
+            )
+            self.assertEqual(run.returncode, 0, run.stderr)
+            elements = json.loads(next(output.rglob("*.qsf")).read_text())["SurveyElements"]
+            metadata = pd.read_csv(next(output.rglob("meta_survey.csv")))
+            questions = {
+                item["PrimaryAttribute"]: item["Payload"]["Choices"]
+                for item in elements
+                if item["Element"] == "SQ" and "https://example.org/" in json.dumps(item)
+            }
+            self.assertEqual(len(metadata), len(rows))
+            self.assertEqual(set(questions), set(metadata["QID"]))
+            self.assertEqual(len(questions), rows["clip"].nunique())
+            for row in metadata.itertuples():
+                choices = questions[row.QID]
+                self.assertEqual(len(choices), rows.condition.nunique())
+                self.assertIn(row.resource_link, choices[str(int(row.condition_index))]["Display"])
+
+    def test_small_surveys_keep_each_question_once(self):
+        for size, blocks in [(5, None), (2, 3)]:
+            with self.subTest(size=size, blocks=blocks):
+                options = {
+                    "seed": 1,
+                    "blocks": {"number_of_blocks": blocks, "number_of_questions_per_block": None},
+                }
+                questions = pd.DataFrame({"clip": range(size)})
+                groups = prepare_survey_quotas(questions, options, ["ref", "anchor", "codec"])
+                self.assertCountEqual(pd.concat(groups.values())["clip"], range(size))
