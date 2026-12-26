@@ -47,7 +47,7 @@ def read_hearing_test_metafile(filepath):
     logger.info(
         "HEARING TEST => NUMBER OF AUDIO FILES: {}, # UNIQUE AUDIO FILES {}, # UNIQUE LINKS {}".format(
             len(input_df),
-            input_df.filepath.unique().size,
+            input_df.filename.unique().size,
             input_df.resource_link.unique().size,
         )
     )
@@ -95,7 +95,7 @@ def read_training_metafile(filepath):
     logger.info(
         "TRAINING => NUMBER OF AUDIO FILES: {}, # UNIQUE AUDIO FILES {}, # UNIQUE LINKS {}".format(
             len(input_df),
-            input_df.filepath.unique().size,
+            input_df.filename.unique().size,
             input_df.resource_link.unique().size,
         )
     )
@@ -143,7 +143,7 @@ def read_validation_metafile(filepath):
     logger.info(
         "VALIDATION => NUMBER OF AUDIO FILES: {}, # UNIQUE AUDIO FILES {}, # UNIQUE LINKS {}".format(
             len(input_df),
-            input_df.filepath.unique().size,
+            input_df.filename.unique().size,
             input_df.resource_link.unique().size,
         )
     )
@@ -192,7 +192,7 @@ def read_survey_experiment_input_metafile(filepath):
     logger.info(
         "TESTING => NUMBER OF AUDIO FILES: {}, # UNIQUE AUDIO FILES {}, # UNIQUE LINKS {}".format(
             len(input_df),
-            input_df.filepath.unique().size,
+            input_df.filename.unique().size,
             input_df.resource_link.unique().size,
         )
     )
