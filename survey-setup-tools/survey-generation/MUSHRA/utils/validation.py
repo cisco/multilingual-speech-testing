@@ -8,8 +8,14 @@ validation of the json input.
 """
 
 import os
+from pathlib import Path
 import pandas as pd
 import logging
+
+def file_key(filename):
+    """Match conditions by basename, removing only the final extension."""
+    return Path(filename).stem
+
 
 def validate_json_input(args_dict):
     """Validate MUSHRA json input.
@@ -217,10 +223,6 @@ def validate_survey_testing_input(df_testing, target_column):
             not df_testing[column].isnull().values.any()
         ), "NaN/None values detected in column: {} ".format(column)
 
-    target_filename_set = set(
-        [item.split(".")[0] for item in df_testing[target_column].tolist()]
-    )
-
     # Assert one of the names is "ref"
     condition_names = [
         item for item in set(df_testing["condition"].tolist())
@@ -231,11 +233,10 @@ def validate_survey_testing_input(df_testing, target_column):
     assert (
         "anchor" in condition_names
     ), "The condition: 'anchor' must exists in the conditions to run the test"
-    
-    # Check file exists in all conditions
-    for condition in condition_names:
-        # files exists in every condition
-        # For each unique filename, check if both 'ref' and 'anchor' conditions exist
-        for filename in target_filename_set:
-            conditions_for_file = df_testing[df_testing[target_column].str.startswith(filename)]['condition'].unique()
-            assert condition in conditions_for_file, f"File '{filename}' is missing '{condition}' condition."
+
+    # Match whole file keys so file10 cannot supply missing conditions for file1.
+    file_keys = df_testing[target_column].map(file_key)
+    for filename, rows in df_testing.groupby(file_keys, sort=False):
+        present = set(rows["condition"])
+        for condition in condition_names:
+            assert condition in present, f"File '{filename}' is missing '{condition}' condition."

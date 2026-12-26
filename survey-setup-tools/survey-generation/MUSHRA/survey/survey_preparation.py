@@ -6,10 +6,10 @@ MUSHRA survey preparation utilities
 """
 
 from collections import defaultdict
-import os
 import pandas as pd
 import random
 
+from utils.validation import file_key
 from template_helpers.mushra_questions import (
     create_testing_question,
     create_training_choice_template,
@@ -138,7 +138,7 @@ def prepare_survey_quotas(testing_df, qualtrics_conf, conditions):
         )
 
     if number_of_questions_per_block is None and (not number_of_blocks is None):
-        number_of_questions_per_block = len(testing_df) // number_of_blocks
+        number_of_questions_per_block = max(1, len(testing_df) // number_of_blocks)
 
     #####################################
     # PART 1: Assign blocks to testing df
@@ -170,7 +170,7 @@ def prepare_survey_quotas(testing_df, qualtrics_conf, conditions):
 
     # CASE 1:
     # The len of the final block is equal to the len of other blocks
-    if last_block_size == number_of_questions_per_block:
+    if current_block_index == 1 or last_block_size == number_of_questions_per_block:
         print("Block distribution is even - no adjustments needed")
 
     # CASE 2 + 3:
@@ -377,12 +377,11 @@ def prepare_testing_questions(
     )
     current_number_of_components = get_number_of_survey_components(survey_data) + 1
 
-    # Create map between conditon and condition column name in the dataframe
-    condition_columns = [
-        column for column in testing_df.columns.tolist() if "link" in column
-    ]
+    # Only generated condition links are choices. resource_link is the source row.
+    suffix = "_condition_s3_filepath_link"
     condition_columns_map = {
-        item.split("_condition_")[0]: item for item in condition_columns
+        column[:-len(suffix)]: column
+        for column in testing_df.columns if column.endswith(suffix)
     }
 
     condition_index_mapping = {}
@@ -538,9 +537,7 @@ def update_metafile_for_survey_creation(
     upload_df rows --> files in survey
     """
     # Define common key between dataframe and folder (name without extension)
-    input_df["common_key"] = input_df.apply(
-        lambda row: os.path.basename(row[target_filename_column]).split(".")[0], axis=1
-    )
+    input_df["common_key"] = input_df[target_filename_column].map(file_key)
 
     # Create mappings: common key - filepaths/s3_filepaths/s3_links
     filepath_mappings = defaultdict(dict)
@@ -867,8 +864,8 @@ def add_condition(
     for file in target_files:
         new_row = pd.DataFrame(
             {
-                target_column: [target_column],
-                "common_key": [file.split(".")[0]],
+                target_column: [file],
+                "common_key": [file_key(file)],
                 "filepath": [file],
                 "condition": [condition_name],
             }
@@ -902,17 +899,16 @@ def make_df_testing(conditions, input_testing_df, target_filename_column="filena
         )
 
     df_testing.reset_index(inplace=True, drop=True)
-    input_testing_df["common_key"] = input_testing_df.apply(
-        lambda row: os.path.basename(row[target_filename_column]).split(".")[0], axis=1
-    )
+    input_testing_df["common_key"] = input_testing_df[target_filename_column].map(file_key)
 
     # make a copy because the full df is needed later
     input_testing_df_copy = input_testing_df.copy()
-    for col in [target_filename_column, "filepath", "condition"]:
+    for col in [target_filename_column, "filepath"]:
         if col in input_testing_df_copy.columns:
             input_testing_df_copy = input_testing_df_copy.drop(columns=[col])
 
-    df_testing = df_testing.merge(input_testing_df_copy, how="left", on="common_key")
+    # Each condition has its own resource link for the same file.
+    df_testing = df_testing.merge(input_testing_df_copy, how="left", on=["common_key", "condition"])
 
     return df_testing
 
